@@ -1,229 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Studies of Sugarcane Production and Applications">
+  <title>Sugarcane Production</title>
 
-    <meta
-      name="description"
-      content="A college project exploring sugarcane production, varieties, analysis, and applications."
-    />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    <title>Sugarcane Production</title>
+    html {
+      scroll-behavior: smooth;
+    }
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4fbf5;
+      color: #183c1c;
+    }
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
-      rel="stylesheet"
-    />
+    /* Top Header */
+    .top-header {
+      min-height: 80px;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      background-color: #1b5e20;
+      color: white;
+    }
 
-    <link rel="stylesheet" href="style.css" />
-  </head>
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
 
-  <body>
-    <header class="site-header">
-      <div class="top-header">
-        <a class="brand" href="#home" aria-label="Sugarcane Production home">
-          <span class="logo-badge" aria-hidden="true">
-            <svg viewBox="0 0 48 48">
-              <path class="stem" d="M24 37V17" />
-              <path
-                class="leaf leaf-left"
-                d="M24 24C14 25 10 20 11 13c8 0 13 4 13 11Z"
-              />
-              <path
-                class="leaf leaf-right"
-                d="M24 19c1-8 7-12 14-11 0 8-5 12-14 11Z"
-              />
-              <path
-                class="leaf leaf-bottom"
-                d="M24 31c-7 0-11-4-11-9 7 0 11 3 11 9Z"
-              />
-            </svg>
-          </span>
+    .logo {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+    }
 
-          <span class="brand-name">Sugarcane Production</span>
-        </a>
+    .brand-title {
+      font-size: 28px;
+      font-weight: bold;
+    }
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+    /* Sub Header */
+    .sub-header {
+      padding: 10px 15px;
+      background-color: #c8e6c9;
+      color: #17621e;
+      font-size: 16px;
+      font-weight: bold;
+    }
 
-      <div class="sub-header">
-        <div class="container">
-          <span class="eyebrow">Agriculture • Research • Innovation</span>
+    /* Navigation */
+    .navigation {
+      background-color: #2e7d32;
+      min-height: 42px;
+    }
 
-          <strong>
-            Welcome to Studies of Sugarcane and Applications
-          </strong>
-        </div>
-      </div>
+    .nav-list {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+    }
 
-      <nav class="navigation" aria-label="Main navigation">
-        <div class="container nav-inner">
-          <a class="nav-link active" href="#home">#Home</a>
-          <a class="nav-link" href="#sugarcane-types">
-            #Sugarcane Types
-          </a>
-          <a class="nav-link" href="#analysis">#Analysis</a>
-          <a class="nav-link" href="#overview">#</a>
-          <a class="nav-link" href="#applications">#</a>
-          <a class="nav-link" href="#research">#Research</a>
-          <a class="nav-link" href="#contact">#</a>
-        </div>
-      </nav>
-    </header>
+    .nav-list li a {
+      display: block;
+      padding: 13px 20px;
+      color: #102d12;
+      text-decoration: none;
+      font-size: 15px;
+      transition: background-color 0.3s, color 0.3s;
+    }
 
-    <main>
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <div class="hero-content">
-          <span class="hero-kicker">From field to future</span>
+    .nav-list li a:hover,
+    .nav-list li a.active {
+      background-color: #1b5e20;
+      color: white;
+    }
 
-          <h1 id="hero-title">
-            Advanced Studies of Sugarcane Production &amp; Applications
-          </h1>
+    /* Hero Section */
+    .hero {
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
 
+      background-image:
+        linear-gradient(rgba(30, 45, 30, 0.15), rgba(20, 30, 15, 0.25)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85");
+
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero-box {
+      width: min(900px, 100%);
+      padding: 22px 28px;
+      border-radius: 9px;
+      background-color: rgba(40, 30, 20, 0.62);
+      text-align: center;
+      color: white;
+    }
+
+    .hero-box h1 {
+      font-size: clamp(25px, 4vw, 42px);
+      line-height: 1.2;
+      font-weight: bold;
+    }
+
+    /* Content Area */
+    .content {
+      padding: 50px 24px;
+      background-color: #f4fbf5;
+    }
+
+    .content-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .intro h2 {
+      color: #1b5e20;
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .intro p {
+      color: #55745a;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      padding: 25px;
+      border: 1px solid #d6ead8;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 5px 18px rgba(27, 94, 32, 0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(27, 94, 32, 0.15);
+    }
+
+    .card-number {
+      width: 45px;
+      height: 45px;
+      margin-bottom: 15px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #c8e6c9;
+      color: #1b5e20;
+      font-weight: bold;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1b5e20;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #5c7460;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* Bottom Highlight */
+    .highlight {
+      margin-top: 25px;
+      padding: 30px;
+      border-radius: 10px;
+      background-color: #1b5e20;
+      color: white;
+      text-align: center;
+    }
+
+    .highlight h2 {
+      font-size: 25px;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      padding: 20px;
+      background-color: #124819;
+      color: #c8e6c9;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 700px) {
+      .top-header {
+        padding: 12px 15px;
+      }
+
+      .logo {
+        width: 48px;
+        height: 48px;
+        font-size: 25px;
+      }
+
+      .brand-title {
+        font-size: 21px;
+      }
+
+      .nav-list {
+        display: block;
+      }
+
+      .nav-list li a {
+        padding: 10px 15px;
+      }
+
+      .hero {
+        min-height: 360px;
+      }
+
+      .hero-box {
+        padding: 20px 15px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .content {
+        padding: 40px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="top-header">
+    <div class="brand">
+      <div class="logo">🌱</div>
+      <div class="brand-title">Sugarcane Production</div>
+    </div>
+  </header>
+
+  <!-- Sub Header -->
+  <div class="sub-header">
+    Welcome to Studies of Sugarcane and Applications
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navigation">
+    <ul class="nav-list">
+      <li><a class="active" href="#home">#Home</a></li>
+      <li><a href="#sugarcane-types">#Sugarcane Types</a></li>
+      <li><a href="#analysis">#Analysis</a></li>
+      <li><a href="#overview">#</a></li>
+      <li><a href="#applications">#</a></li>
+      <li><a href="#research">#Research</a></li>
+      <li><a href="#contact">#</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-box">
+      <h1>
+        Advanced Studies of Sugarcane Production &amp; Applications
+      </h1>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="content">
+    <div class="content-container">
+
+      <section class="intro" id="overview">
+        <h2>Understanding Sugarcane Production</h2>
+        <p>
+          Explore the cultivation, production, analysis, and applications
+          of sugarcane in agriculture and industry.
+        </p>
+      </section>
+
+      <section class="cards">
+
+        <article class="card" id="sugarcane-types">
+          <div class="card-number">01</div>
+          <h3>Sugarcane Types</h3>
           <p>
-            Exploring a crop that powers communities, industries,
-            and a more sustainable tomorrow.
+            Sugarcane has several varieties that are selected according
+            to climate, soil conditions, disease resistance, and expected yield.
           </p>
+        </article>
 
-          <a class="hero-button" href="#sugarcane-types">
-            Explore the study
-            <span aria-hidden="true">↓</span>
-          </a>
-        </div>
+        <article class="card" id="analysis">
+          <div class="card-number">02</div>
+          <h3>Analysis</h3>
+          <p>
+            Production analysis includes crop yield, irrigation, soil quality,
+            fertilizer usage, harvesting methods, and overall productivity.
+          </p>
+        </article>
+
+        <article class="card" id="applications">
+          <div class="card-number">03</div>
+          <h3>Applications</h3>
+          <p>
+            Sugarcane is used to produce sugar, jaggery, ethanol, paper,
+            electricity, animal feed, biofuel, and other useful products.
+          </p>
+        </article>
+
+        <article class="card" id="research">
+          <div class="card-number">04</div>
+          <h3>Research</h3>
+          <p>
+            Modern research focuses on improving crop productivity,
+            reducing water usage, developing resistant varieties,
+            and supporting sustainable agriculture.
+          </p>
+        </article>
+
       </section>
 
-      <section class="content-area">
-        <div class="container">
-          <div class="section-intro" id="overview">
-            <div>
-              <span class="section-label">Project overview</span>
-
-              <h2>
-                Understanding the crop behind countless possibilities.
-              </h2>
-            </div>
-
-            <p>
-              This project brings together key ideas about sugarcane
-              cultivation, varieties, production data, and the applications
-              that make this crop so valuable.
-            </p>
-          </div>
-
-          <div class="card-grid">
-            <article class="study-card" id="sugarcane-types">
-              <div class="card-icon">01</div>
-
-              <div>
-                <span class="card-label">#Sugarcane Types</span>
-
-                <h3>Varieties &amp; cultivation</h3>
-
-                <p>
-                  Discover how climate, soil, and plant characteristics
-                  shape healthy sugarcane growth.
-                </p>
-
-                <a href="#research" class="text-link">
-                  Read more <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <article class="study-card" id="analysis">
-              <div class="card-icon">02</div>
-
-              <div>
-                <span class="card-label">#Analysis</span>
-
-                <h3>Production insights</h3>
-
-                <p>
-                  Compare yield, resource use, and the factors that influence
-                  productivity across regions.
-                </p>
-
-                <a href="#research" class="text-link">
-                  Read more <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <article class="study-card" id="applications">
-              <div class="card-icon">03</div>
-
-              <div>
-                <span class="card-label">#Applications</span>
-
-                <h3>Beyond sugar</h3>
-
-                <p>
-                  Learn how sugarcane supports food, biofuel, paper,
-                  electricity, and circular economies.
-                </p>
-
-                <a href="#research" class="text-link">
-                  Read more <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-
-            <article class="study-card" id="research">
-              <div class="card-icon">04</div>
-
-              <div>
-                <span class="card-label">#Research</span>
-
-                <h3>Building a greener future</h3>
-
-                <p>
-                  Explore research directions for resilient farming,
-                  responsible processing, and innovation.
-                </p>
-
-                <a href="#contact" class="text-link">
-                  Continue exploring <span aria-hidden="true">→</span>
-                </a>
-              </div>
-            </article>
-          </div>
-
-          <div class="callout" id="contact">
-            <div>
-              <span class="section-label">A living field of study</span>
-
-              <h2>
-                Small changes in cultivation can create a bigger harvest
-                for tomorrow.
-              </h2>
-            </div>
-
-            <span class="callout-mark" aria-hidden="true">✦</span>
-          </div>
-        </div>
+      <section class="highlight" id="contact">
+        <h2>
+          Sugarcane is not only a source of sugar,
+          but also a crop of innovation and sustainability.
+        </h2>
       </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="container">
-        <span>© 2026 Sugarcane Production</span>
-        <span>College Project • Agriculture Studies</span>
-      </div>
-    </footer>
+    </div>
+  </main>
 
-    <script src="script.js"></script>
-  </body>
+  <!-- Footer -->
+  <footer>
+    © 2026 Sugarcane Production | College Project
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const navigationLinks = document.querySelectorAll(".nav-list a");
+
+    navigationLinks.forEach(function(link) {
+      link.addEventListener("click", function() {
+        navigationLinks.forEach(function(item) {
+          item.classList.remove("active");
+        });
+
+        this.classList.add("active");
+      });
+    });
+
+    window.addEventListener("scroll", function() {
+      const sections = document.querySelectorAll("section[id]");
+      let currentSection = "";
+
+      sections.forEach(function(section) {
+        const sectionTop = section.offsetTop - 120;
+
+        if (window.scrollY >= sectionTop) {
+          currentSection = section.getAttribute("id");
+        }
+      });
+
+      navigationLinks.forEach(function(link) {
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + currentSection) {
+          link.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+</body>
 </html>
