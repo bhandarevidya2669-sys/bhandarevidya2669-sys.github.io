@@ -1,5 +1,229 @@
-<!-- Background style asel tar: -->
-<div class="hero-section" style="background-image: url('Screenshot 2026-08-22 144359');">
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<!-- Kiwa img tag asel tar: -->
-<img src="sugarcane.jpg" alt="Sugarcane Field">
+    <meta
+      name="description"
+      content="A college project exploring sugarcane production, varieties, analysis, and applications."
+    />
+
+    <title>Sugarcane Production</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="top-header">
+        <a class="brand" href="#home" aria-label="Sugarcane Production home">
+          <span class="logo-badge" aria-hidden="true">
+            <svg viewBox="0 0 48 48">
+              <path class="stem" d="M24 37V17" />
+              <path
+                class="leaf leaf-left"
+                d="M24 24C14 25 10 20 11 13c8 0 13 4 13 11Z"
+              />
+              <path
+                class="leaf leaf-right"
+                d="M24 19c1-8 7-12 14-11 0 8-5 12-14 11Z"
+              />
+              <path
+                class="leaf leaf-bottom"
+                d="M24 31c-7 0-11-4-11-9 7 0 11 3 11 9Z"
+              />
+            </svg>
+          </span>
+
+          <span class="brand-name">Sugarcane Production</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="sub-header">
+        <div class="container">
+          <span class="eyebrow">Agriculture • Research • Innovation</span>
+
+          <strong>
+            Welcome to Studies of Sugarcane and Applications
+          </strong>
+        </div>
+      </div>
+
+      <nav class="navigation" aria-label="Main navigation">
+        <div class="container nav-inner">
+          <a class="nav-link active" href="#home">#Home</a>
+          <a class="nav-link" href="#sugarcane-types">
+            #Sugarcane Types
+          </a>
+          <a class="nav-link" href="#analysis">#Analysis</a>
+          <a class="nav-link" href="#overview">#</a>
+          <a class="nav-link" href="#applications">#</a>
+          <a class="nav-link" href="#research">#Research</a>
+          <a class="nav-link" href="#contact">#</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <span class="hero-kicker">From field to future</span>
+
+          <h1 id="hero-title">
+            Advanced Studies of Sugarcane Production &amp; Applications
+          </h1>
+
+          <p>
+            Exploring a crop that powers communities, industries,
+            and a more sustainable tomorrow.
+          </p>
+
+          <a class="hero-button" href="#sugarcane-types">
+            Explore the study
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="content-area">
+        <div class="container">
+          <div class="section-intro" id="overview">
+            <div>
+              <span class="section-label">Project overview</span>
+
+              <h2>
+                Understanding the crop behind countless possibilities.
+              </h2>
+            </div>
+
+            <p>
+              This project brings together key ideas about sugarcane
+              cultivation, varieties, production data, and the applications
+              that make this crop so valuable.
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <article class="study-card" id="sugarcane-types">
+              <div class="card-icon">01</div>
+
+              <div>
+                <span class="card-label">#Sugarcane Types</span>
+
+                <h3>Varieties &amp; cultivation</h3>
+
+                <p>
+                  Discover how climate, soil, and plant characteristics
+                  shape healthy sugarcane growth.
+                </p>
+
+                <a href="#research" class="text-link">
+                  Read more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="study-card" id="analysis">
+              <div class="card-icon">02</div>
+
+              <div>
+                <span class="card-label">#Analysis</span>
+
+                <h3>Production insights</h3>
+
+                <p>
+                  Compare yield, resource use, and the factors that influence
+                  productivity across regions.
+                </p>
+
+                <a href="#research" class="text-link">
+                  Read more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="study-card" id="applications">
+              <div class="card-icon">03</div>
+
+              <div>
+                <span class="card-label">#Applications</span>
+
+                <h3>Beyond sugar</h3>
+
+                <p>
+                  Learn how sugarcane supports food, biofuel, paper,
+                  electricity, and circular economies.
+                </p>
+
+                <a href="#research" class="text-link">
+                  Read more <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="study-card" id="research">
+              <div class="card-icon">04</div>
+
+              <div>
+                <span class="card-label">#Research</span>
+
+                <h3>Building a greener future</h3>
+
+                <p>
+                  Explore research directions for resilient farming,
+                  responsible processing, and innovation.
+                </p>
+
+                <a href="#contact" class="text-link">
+                  Continue exploring <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="callout" id="contact">
+            <div>
+              <span class="section-label">A living field of study</span>
+
+              <h2>
+                Small changes in cultivation can create a bigger harvest
+                for tomorrow.
+              </h2>
+            </div>
+
+            <span class="callout-mark" aria-hidden="true">✦</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>© 2026 Sugarcane Production</span>
+        <span>College Project • Agriculture Studies</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
